@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+
+}
+:root{
+    --color-primary:#CF4B00;
+    --color-text:#DC0E0E;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: blueviolet;
+}
+
+#main-para{
+    line-height: 1.7;
+    font-size: 24px;
+}
+
+h2{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+ul li{
+    margin-left:20px;
+    text-decoration: underline;
+}
+
+ol li{
+    margin-left:20px;
+    text-decoration: underline;
+}
+
+img{
+    border-radius: 24px;
+}
+
+nav ul{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    list-style: none;
+
+}
+
+nav ul li a{
+  text-decoration: none;
+  color:var(--color-text);
+}
